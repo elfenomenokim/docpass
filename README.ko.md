@@ -8,6 +8,7 @@ PDF·엑셀·워드·파워포인트 파일의 열기 암호를 확인하고, �
 
 [English](README.md) · Rust 1.89+
 
+[![crates.io](https://img.shields.io/crates/v/docpass)](https://crates.io/crates/docpass)
 [![license](https://img.shields.io/github/license/elfenomenokim/docpass)](LICENSE)
 
 [설치](#설치) · [바로 써 보기](#바로-써-보기) · [다른 도구와 비교](#다른-도구와-비교) · [지원 형식](#지원-형식) · [사용법](#사용법) · [한계](#한계)

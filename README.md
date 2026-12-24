@@ -8,6 +8,7 @@ A command-line tool that checks, opens and sets the opening password of PDF, Exc
 
 [한국어](README.ko.md) · Rust 1.89+
 
+[![crates.io](https://img.shields.io/crates/v/docpass)](https://crates.io/crates/docpass)
 [![license](https://img.shields.io/github/license/elfenomenokim/docpass)](LICENSE)
 
 [Install](#install) · [Quick start](#quick-start) · [Why](#why) · [Formats](#formats) · [Reference](#reference) · [Limits](#limits)
