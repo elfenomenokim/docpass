@@ -1,0 +1,16 @@
+{
+ "name": "docpass",
+ "sentence": "Check, open and set the opening password of PDF, Excel, Word and PowerPoint files.",
+ "tag": "RUST · CLI",
+ "terminal": [
+  "$ docpass check fern.xlsx",
+  "fern.xlsx: Excel, needs a password to open",
+  "$ docpass open fern.xlsx --password-file pw.txt",
+  "fern.xlsx: unlocked → ./fern-unlocked.xlsx"
+ ],
+ "flow": [
+  "Read your file, never change it",
+  "Open or lock with your password",
+  "Read the new file back, then name it"
+ ]
+}

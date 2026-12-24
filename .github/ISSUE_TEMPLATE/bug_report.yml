@@ -1,0 +1,48 @@
+name: Bug report
+description: A file was not recognized, not opened or not locked, or a new file is wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach a real document or a real password. Do not report a security problem here: use the
+        Security tab's "Report a vulnerability" form. See SECURITY.md.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: The command and its output, with private names removed.
+      placeholder: |
+        $ docpass open estimate.xlsx --password ...
+        estimate.xlsx: The file is damaged or in a format that cannot be read (...)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of `docpass --version`, or the commit you built.
+      placeholder: docpass 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: System
+      placeholder: Windows 11 x64
+    validations:
+      required: true
+  - type: input
+    id: origin
+    attributes:
+      label: Which program locked the file
+      description: Name and version, if you know them. For a PDF, the producer in its properties helps.
+      placeholder: Excel 2010
+    validations:
+      required: false

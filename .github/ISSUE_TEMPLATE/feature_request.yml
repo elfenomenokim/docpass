@@ -1,0 +1,34 @@
+name: Feature request
+description: Something docpass does not do today.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        docpass opens files with a password you know. Finding or guessing passwords is out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you cannot do now, and the command you wish existed.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: What you do now
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part does this touch
+      options:
+        - PDF
+        - Excel, Word or PowerPoint (current formats)
+        - xls or doc
+        - another file format
+        - options and output
+        - installation
+    validations:
+      required: true

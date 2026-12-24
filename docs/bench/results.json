@@ -1,0 +1,532 @@
+{
+ "computer": "Apple M5 Pro, Darwin 27.0.0",
+ "versions": {
+  "docpass": "0.1.0",
+  "qpdf": "12.4.3",
+  "msoffcrypto-tool": "6.1.2",
+  "python": "3.13.18"
+ },
+ "runs_per_time": 30,
+ "open": [
+  {
+   "file": "PDF, RC4 40-bit",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "msoffcrypto-tool": null
+  },
+  {
+   "file": "PDF, RC4 128-bit",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "msoffcrypto-tool": null
+  },
+  {
+   "file": "PDF, AES-128",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "msoffcrypto-tool": null
+  },
+  {
+   "file": "PDF, AES-256",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "msoffcrypto-tool": null
+  },
+  {
+   "file": "doc, RC4 CryptoAPI, bits: 128 (made by our tests)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "xls, RC4 CryptoAPI, bits: 128 (made by our tests)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "doc, RC4 CryptoAPI, bits: 40 (made by our tests)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "xls, RC4 CryptoAPI, bits: 40 (made by our tests)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "doc, RC4 of Office 97 (made by our tests)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "xls, RC4 of Office 97 (made by our tests)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "xlsx, Office 2010 (AES-128, SHA-1) (locked by Office)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "xlsx, Office 2013 (AES-256, SHA-512) (locked by Office)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "docx, Office 2013 (AES-256, SHA-512) (locked by Office)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "docx, Office 2007 (AES-128) (locked by Office)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "xls, RC4 CryptoAPI (locked by Office)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "doc, RC4 CryptoAPI (locked by Office)",
+   "docpass": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "ppt, RC4 CryptoAPI (locked by Office)",
+   "docpass": {
+    "check": null,
+    "open": false,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  },
+  {
+   "file": "xls, XOR (locked by Office)",
+   "docpass": {
+    "check": null,
+    "open": false,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": false
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "check": true,
+    "open": true,
+    "wrong_password_refused": true,
+    "file_left_after_wrong_password": true
+   }
+  }
+ ],
+ "set": [
+  {
+   "file": "pdf",
+   "docpass": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "qpdf": true
+    }
+   },
+   "qpdf": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "qpdf": true
+    }
+   },
+   "msoffcrypto-tool": null
+  },
+  {
+   "file": "xlsx",
+   "docpass": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "msoffcrypto-tool": true
+    }
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "msoffcrypto-tool": true
+    }
+   }
+  },
+  {
+   "file": "docx",
+   "docpass": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "msoffcrypto-tool": true
+    }
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "msoffcrypto-tool": true
+    }
+   }
+  },
+  {
+   "file": "pptx",
+   "docpass": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "msoffcrypto-tool": true
+    }
+   },
+   "qpdf": null,
+   "msoffcrypto-tool": {
+    "exit": 0,
+    "opened_by": {
+     "docpass": true,
+     "msoffcrypto-tool": true
+    }
+   }
+  }
+ ],
+ "time": [
+  {
+   "file": "small pdf",
+   "bytes": 20698,
+   "job": "check",
+   "docpass": {
+    "median_ms": 6.6,
+    "min_ms": 4.6
+   },
+   "qpdf": {
+    "median_ms": 16.2,
+    "min_ms": 10.1
+   }
+  },
+  {
+   "file": "small pdf",
+   "bytes": 20698,
+   "job": "open",
+   "docpass": {
+    "median_ms": 14.5,
+    "min_ms": 10.3
+   },
+   "qpdf": {
+    "median_ms": 31.0,
+    "min_ms": 24.8
+   }
+  },
+  {
+   "file": "small pdf",
+   "bytes": 20698,
+   "job": "set",
+   "docpass": {
+    "median_ms": 18.2,
+    "min_ms": 9.8
+   },
+   "qpdf": {
+    "median_ms": 31.7,
+    "min_ms": 19.8
+   }
+  },
+  {
+   "file": "small xlsx",
+   "bytes": 20438,
+   "job": "check",
+   "docpass": {
+    "median_ms": 62.8,
+    "min_ms": 22.6
+   },
+   "msoffcrypto-tool": {
+    "median_ms": 184.1,
+    "min_ms": 88.1
+   }
+  },
+  {
+   "file": "small xlsx",
+   "bytes": 20438,
+   "job": "open",
+   "docpass": {
+    "median_ms": 179.5,
+    "min_ms": 111.5
+   },
+   "msoffcrypto-tool": {
+    "median_ms": 373.4,
+    "min_ms": 207.8
+   }
+  },
+  {
+   "file": "small xlsx",
+   "bytes": 20438,
+   "job": "set",
+   "docpass": {
+    "median_ms": 129.7,
+    "min_ms": 62.6
+   },
+   "msoffcrypto-tool": {
+    "median_ms": 339.8,
+    "min_ms": 103.6
+   }
+  },
+  {
+   "file": "large pdf",
+   "bytes": 10003749,
+   "job": "check",
+   "docpass": {
+    "median_ms": 22.0,
+    "min_ms": 12.2
+   },
+   "qpdf": {
+    "median_ms": 18.5,
+    "min_ms": 10.4
+   }
+  },
+  {
+   "file": "large pdf",
+   "bytes": 10003749,
+   "job": "open",
+   "docpass": {
+    "median_ms": 50.3,
+    "min_ms": 36.1
+   },
+   "qpdf": {
+    "median_ms": 129.0,
+    "min_ms": 75.1
+   }
+  },
+  {
+   "file": "large pdf",
+   "bytes": 10003749,
+   "job": "set",
+   "docpass": {
+    "median_ms": 63.9,
+    "min_ms": 41.2
+   },
+   "qpdf": {
+    "median_ms": 123.1,
+    "min_ms": 75.3
+   }
+  },
+  {
+   "file": "large xlsx",
+   "bytes": 10000438,
+   "job": "check",
+   "docpass": {
+    "median_ms": 46.1,
+    "min_ms": 27.1
+   },
+   "msoffcrypto-tool": {
+    "median_ms": 92.6,
+    "min_ms": 76.0
+   }
+  },
+  {
+   "file": "large xlsx",
+   "bytes": 10000438,
+   "job": "open",
+   "docpass": {
+    "median_ms": 175.9,
+    "min_ms": 130.9
+   },
+   "msoffcrypto-tool": {
+    "median_ms": 201.1,
+    "min_ms": 151.1
+   }
+  },
+  {
+   "file": "large xlsx",
+   "bytes": 10000438,
+   "job": "set",
+   "docpass": {
+    "median_ms": 795.5,
+    "min_ms": 663.1
+   },
+   "msoffcrypto-tool": {
+    "median_ms": 208.9,
+    "min_ms": 141.9
+   }
+  }
+ ]
+}

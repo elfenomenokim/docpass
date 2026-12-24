@@ -1,0 +1,113 @@
+{
+ "out": "how-it-works{ko}.{theme}",
+ "width": 560,
+ "accent": [
+  "#0f5c63",
+  "#f2b84b"
+ ],
+ "stack": [
+  {
+   "box": [
+    "Your file",
+    "내 파일"
+   ],
+   "note": [
+    "read only, never changed",
+    "읽기만 하고 고치지 않음"
+   ],
+   "look": "accent"
+  },
+  {
+   "cols": [
+    [
+     {
+      "arrow": "open"
+     },
+     {
+      "box": [
+       "Unlock",
+       "암호 풀기"
+      ],
+      "note": [
+       "with a password you know",
+       "아는 암호로"
+      ]
+     },
+     {
+      "arrow": ""
+     }
+    ],
+    [
+     {
+      "arrow": "set"
+     },
+     {
+      "box": [
+       "Lock",
+       "암호 걸기"
+      ],
+      "note": [
+       "AES-256",
+       "AES-256"
+      ]
+     },
+     {
+      "arrow": ""
+     }
+    ]
+   ]
+  },
+  {
+   "box": [
+    "Read the result back",
+    "결과를 다시 읽어 확인"
+   ],
+   "note": [
+    "does it open, is it complete?",
+    "잘 열리고 빠진 내용이 없는지"
+   ]
+  },
+  {
+   "cols": [
+    [
+     {
+      "arrow": [
+       "good",
+       "이상 없음"
+      ]
+     },
+     {
+      "box": [
+       "New file",
+       "새 파일"
+      ],
+      "note": [
+       "beside your file",
+       "원본 옆에"
+      ],
+      "look": "soft"
+     }
+    ],
+    [
+     {
+      "arrow": [
+       "not good",
+       "이상 있음"
+      ]
+     },
+     {
+      "box": [
+       "No file",
+       "만들지 않음"
+      ],
+      "note": [
+       "and the reason",
+       "이유를 알려 줌"
+      ],
+      "look": "soft"
+     }
+    ]
+   ]
+  }
+ ]
+}
