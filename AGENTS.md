@@ -28,9 +28,9 @@ Goal: the user can check, open and lock their own files with `docpass`. No step 
 6. If a file does not open:
    - `wrong_password`: ask for the password again. Check capital letters and spaces. Do not try passwords of your own.
    - `refused`: read `message`. Most often the new name is taken: use `--out DIR`, never remove the existing file.
-   - `unreadable`: the format is one of those under Limits in the README, or the file is damaged. Say which.
+   - `unreadable`: the format is one of those under Limits in docs/commands.md, or the file is damaged. Say which.
 
-For a script or an agent, `--json` gives one object with a result for each file. The exit codes are in the README.
+For a script or an agent, `--json` gives one object with a result for each file. The exit codes are in docs/commands.md.
 
 ## Layout
 

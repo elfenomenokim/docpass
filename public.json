@@ -1,6 +1,6 @@
 {
   "repo": "docpass",
-  "description": "A command-line tool that checks, opens and sets the opening password of PDF, Excel, Word and PowerPoint files.",
+  "description": "Command-line tool that removes, adds and checks the password of PDF, Excel, Word and PowerPoint files, in batches and offline. For passwords you know; it does not crack them.",
   "topics": [
     "pdf",
     "excel",
@@ -22,6 +22,8 @@
     "public.json",
     "README.md",
     "README.ko.md",
+    "docs/commands.md",
+    "docs/ko/commands.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
     "SECURITY.md",

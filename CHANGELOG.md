@@ -4,6 +4,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- New, shorter README in English and Korean, with install commands that put the program on the `PATH`.
+  Reference, formats, comparison and limits moved to `docs/`.
+
 ## [0.1.0] - 2026-12-25
 
 First public release.
